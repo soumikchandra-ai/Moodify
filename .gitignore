@@ -1,0 +1,9 @@
+vmood/
+.env
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.DS_Store
+test_*.py
+*.http
